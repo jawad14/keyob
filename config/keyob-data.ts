@@ -115,7 +115,7 @@ export const valueCards: ValueCard[] = [
     tag: 'Risk Mitigation',
     heading: 'Proactive risk reduction.',
     body: 'Secure your cloud, data, and models with rigorous cyber security and AI governance.',
-    href: '#methodology',
+    href: '/what-we-do/ai-security',
     variant: 'vcard--lime',
     svgPaths: '<path d="M70 18 L104 30 L104 68 C104 92 88 108 70 116 C52 108 36 92 36 68 L36 30 Z"/><rect x="58" y="60" width="24" height="24" rx="3"/><path d="M62 60 L62 50 C62 44 65 40 70 40 C75 40 78 44 78 50 L78 60"/><circle cx="70" cy="72" r="1.8"/><path d="M114 52 L120 52 M117 49 L117 55"/><path d="M22 78 L28 78 M25 75 L25 81"/><path d="M108 96 L112 96 M110 94 L110 98"/>',
   },

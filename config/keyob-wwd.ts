@@ -1,6 +1,6 @@
 export type WwdStage = {
   title: string;
-  label: 'Start here' | 'Enter here' | 'Connect next' | 'Scale with AI';
+  label: 'Start here' | 'Enter here' | 'Connect next' | 'Scale with AI' | 'Runs alongside';
   who: string;
   services: string[];
   outcome: string;
@@ -179,6 +179,27 @@ export const wwdStages: WwdStage[] = [
       label: 'Explore Business Intelligence & Dashboards',
     },
   },
+  {
+    title: 'Security, Governance & AI Risk',
+    label: 'Runs alongside',
+    who: 'Businesses running AI tools, agents or customer data that nobody has assessed or governed.',
+    services: [
+      'AI security assessment',
+      'Exposure check',
+      'Identity & access hardening',
+      'AI agent permission review',
+      'AI use policy',
+      'Essential Eight alignment',
+      'ISO 42001 & AI governance',
+      'Board reporting',
+    ],
+    outcome:
+      'You know what you are exposed to, the riskiest gaps are closed, and the AI you run is governed.',
+    link: {
+      href: '/what-we-do/ai-security',
+      label: 'Explore AI Security',
+    },
+  },
 ];
 
 export const wwdStageCards: WwdStageCard[] = [
@@ -283,6 +304,11 @@ export const wwdEcoNodes = [
   'Integrations & Cloud',
   'Cybersecurity & Governance',
 ];
+
+/** Ecosystem nodes that have a page of their own. */
+export const wwdEcoLinks: Record<string, string> = {
+  'Cybersecurity & Governance': '/what-we-do/ai-security',
+};
 
 export const wwdLadderStages = [
   'Brand Foundation',

@@ -16,9 +16,9 @@ export function WwdPathway() {
             A practical route from <em>digital presence to intelligent operations.</em>
           </h2>
           <p className="wwd-lead">
-            Eight stages, one connected direction. Start at the beginning, enter in the middle,
-            or skip what you&apos;ve already built — the path still leads to the same connected
-            business.
+            Eight stages, one connected direction, with security running alongside all of them.
+            Start at the beginning, enter in the middle, or skip what you&apos;ve already built —
+            the path still leads to the same connected business.
           </p>
         </div>
 
@@ -28,6 +28,7 @@ export function WwdPathway() {
           <span>Skip if already mature</span>
           <span>Connect next</span>
           <span>Scale with AI</span>
+          <span className="wwd-legend-alongside">Runs alongside</span>
         </div>
 
         <div className="wwd-stairs">

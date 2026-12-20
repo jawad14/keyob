@@ -34,6 +34,18 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       changeFrequency: 'monthly',
       priority: 0.7,
     },
+    {
+      url: url('/what-we-do/ai-security'),
+      lastModified: now,
+      changeFrequency: 'monthly',
+      priority: 0.8,
+    },
+    {
+      url: url('/what-we-do/ai-security/ai-security-assessment'),
+      lastModified: now,
+      changeFrequency: 'monthly',
+      priority: 0.7,
+    },
     { url: url('/stories'), lastModified: now, changeFrequency: 'weekly', priority: 0.8 },
     { url: url('/leadership-team'), lastModified: now, changeFrequency: 'monthly', priority: 0.8 },
     { url: url('/news'), lastModified: now, changeFrequency: 'weekly', priority: 0.8 },

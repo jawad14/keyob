@@ -19,6 +19,12 @@
   --keyob-amber:      #F0681E;
   --keyob-amber-soft: #FF8A4C;
 
+  /* Accent — Security, Governance & AI Risk practice only (pages + homepage
+     band). Bronze on light 6.35:1, on its mist 5.69:1; soft on navy 7.83:1. */
+  --keyob-bronze:      #7A5A1C;
+  --keyob-bronze-soft: #C6A765;
+  --keyob-bronze-mist: #F8F2E4;
+
   --keyob-gradient: linear-gradient(90deg,
     #07101E 0%, #123C8C 35%, #2563D9 65%, #19C6E8 100%);
 

@@ -5,6 +5,7 @@ import { RealitySection } from '@/components/blocks/RealitySection';
 import { WhatWeDoSection } from '@/components/blocks/WhatWeDoSection';
 import { MethodologySection } from '@/components/blocks/MethodologySection';
 import { CapabilitiesSection } from '@/components/blocks/CapabilitiesSection';
+import { HomeSecuritySection } from '@/components/blocks/HomeSecuritySection';
 import { IndustriesSection } from '@/components/blocks/IndustriesSection';
 import { OutcomesSection } from '@/components/blocks/OutcomesSection';
 import { Testimonials } from '@/components/blocks/Testimonials';
@@ -29,6 +30,7 @@ export default function HomePage() {
         <WhatWeDoSection />
         <MethodologySection />
         <CapabilitiesSection />
+        <HomeSecuritySection />
         {/* <IndustriesSection /> */}
         <OutcomesSection />
         <Testimonials />
