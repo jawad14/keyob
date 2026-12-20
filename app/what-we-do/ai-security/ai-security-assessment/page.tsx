@@ -120,18 +120,20 @@ export default function AiSecurityAssessmentPage() {
         />
       ))}
       <RevealOnScroll threshold={0.12} />
-      <ErpHero hero={secAsmHero} visual={<SecAssessmentVisual />} />
-      <main className="sec-page">
-        <SecDefinitionSection head={secAsmWhatHead} def={secAsmDefinition} />
-        <ErpWhyGrid head={secAsmWhyHead} items={secAsmWhy} />
-        <SecListSection head={secAsmScopeHead} items={secAsmScope} />
-        <SecCardsSection head={secAsmReceiveHead} items={secAsmReceive} />
-        <ErpSteps head={secAsmStepsHead} steps={secAsmSteps} />
-        <SecTableSection head={secAsmTiersHead} table={secAsmTiers} id="tiers" />
-        <SecConnectSection data={secAsmNext} />
-        <ErpFaq head={secAsmFaqHead} items={secAsmFaq} />
-        <ErpFinalCtaSection cta={secAsmCta} />
-      </main>
+      <div className="sec-page">
+        <ErpHero hero={secAsmHero} visual={<SecAssessmentVisual />} />
+        <main>
+          <SecDefinitionSection head={secAsmWhatHead} def={secAsmDefinition} />
+          <ErpWhyGrid head={secAsmWhyHead} items={secAsmWhy} />
+          <SecListSection head={secAsmScopeHead} items={secAsmScope} />
+          <SecCardsSection head={secAsmReceiveHead} items={secAsmReceive} />
+          <ErpSteps head={secAsmStepsHead} steps={secAsmSteps} />
+          <SecTableSection head={secAsmTiersHead} table={secAsmTiers} id="tiers" />
+          <SecConnectSection data={secAsmNext} />
+          <ErpFaq head={secAsmFaqHead} items={secAsmFaq} defaultOpen={null} />
+          <ErpFinalCtaSection cta={secAsmCta} />
+        </main>
+      </div>
       <Footer />
     </>
   );

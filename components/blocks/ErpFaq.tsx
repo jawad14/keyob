@@ -6,8 +6,16 @@ import { useState } from 'react';
 import type { ErpFaqItem, ErpSectionHead } from '@/config/keyob-erp';
 import { ErpSecHead } from './ErpSections';
 
-export function ErpFaq({ head, items }: { head: ErpSectionHead; items: ErpFaqItem[] }) {
-  const [openIndex, setOpenIndex] = useState<number | null>(0);
+export function ErpFaq({
+  head,
+  items,
+  defaultOpen = 0,
+}: {
+  head: ErpSectionHead;
+  items: ErpFaqItem[];
+  defaultOpen?: number | null;
+}) {
+  const [openIndex, setOpenIndex] = useState<number | null>(defaultOpen);
 
   return (
     <section className="erp-sct erp-sct--ice" id="faq">

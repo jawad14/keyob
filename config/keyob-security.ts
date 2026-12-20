@@ -61,7 +61,7 @@ export const secHero: ErpHero = {
 
 export const secWhatHead: ErpSectionHead = {
   eyebrow: 'The short answer',
-  heading: { lead: 'What AI security', em: 'actually means' },
+  heading: { lead: 'What AI security actually means', em: '' },
 };
 
 export const secDefinition: SecDefinition = {
@@ -73,11 +73,7 @@ export const secDefinition: SecDefinition = {
 
 export const secWhyHead: ErpSectionHead = {
   eyebrow: 'Why it matters',
-  heading: {
-    lead: 'Why this became',
-    em: 'urgent',
-    tail: 'rather than important',
-  },
+  heading: { lead: 'Why this became urgent rather than important', em: '' },
   sub: 'Security used to be a slow problem. An attacker had to research a target, write something plausible and wait. AI removed all three constraints, and most Australian businesses are still defending at the old speed.',
 };
 
@@ -116,11 +112,7 @@ export const secWhy: ErpWhy[] = [
 
 export const secSignsHead: ErpSectionHead = {
   eyebrow: 'How to tell',
-  heading: {
-    lead: 'Signs you are',
-    em: 'more exposed',
-    tail: 'than you think',
-  },
+  heading: { lead: 'Signs you are more exposed than you think', em: '' },
   sub: 'None of these mean something has gone wrong. They mean nobody would know if it had.',
 };
 
@@ -139,7 +131,7 @@ export const secSigns: string[] = [
 
 export const secDeliverablesHead: ErpSectionHead = {
   eyebrow: 'What you get',
-  heading: { lead: 'What the work', em: 'actually produces' },
+  heading: { lead: 'What the work actually produces', em: '' },
   sub: 'Security work that ends in a report nobody acts on is wasted money. Every engagement finishes with a ranked list, a named owner for each item and a fixed scope for the first round of fixes.',
 };
 
@@ -178,7 +170,7 @@ export const secDeliverables: ErpWhy[] = [
 
 export const secStepsHead: ErpSectionHead = {
   eyebrow: 'How we work',
-  heading: { lead: 'How an engagement', em: 'runs' },
+  heading: { lead: 'How an engagement runs', em: '' },
   sub: 'Short, fixed and in this order. We do not sell a monitoring subscription before anyone has looked at what you have.',
 };
 
@@ -212,7 +204,7 @@ export const secSteps: ErpStep[] = [
 
 export const secCompareHead: ErpSectionHead = {
   eyebrow: 'Often confused',
-  heading: { lead: 'AI security, cyber security and', em: 'AI governance' },
+  heading: { lead: 'AI security, cyber security and AI governance', em: '' },
   sub: 'They overlap, and the overlap is where most businesses have a gap. Here is the ground each one covers.',
 };
 
@@ -273,10 +265,7 @@ export const secCompareTable: SecTable = {
 export const secConnect: SecConnect = {
   head: {
     eyebrow: 'How it connects',
-    heading: {
-      lead: 'Security is not really stage nine.',
-      em: 'It runs alongside all eight.',
-    },
+    heading: { lead: 'Security is not really stage nine. It runs alongside all eight.', em: '' },
   },
   items: [
     {
@@ -304,18 +293,9 @@ export const secConnect: SecConnect = {
   link: PATHWAY,
 };
 
-export const secAssessmentTeaser = {
-  title: 'Want the detail on the assessment itself?',
-  body: 'What we look at, what you receive, how the Essential and Assurance tiers differ and what usually happens next.',
-  cta: {
-    label: 'AI security assessment',
-    href: SEC_ASSESSMENT_PATH,
-  } satisfies ErpCta,
-};
-
 export const secFaqHead: ErpSectionHead = {
   eyebrow: 'Common questions',
-  heading: { lead: 'Questions we are asked about', em: 'AI security' },
+  heading: { lead: 'Questions we are asked about AI security', em: '' },
 };
 
 export const secFaq: ErpFaqItem[] = [
@@ -354,7 +334,7 @@ export const secFaq: ErpFaqItem[] = [
 ];
 
 export const secCta: ErpFinalCta = {
-  heading: { lead: 'Find out what you are', em: 'actually exposed to' },
+  heading: { lead: 'Find out what you are actually exposed to', em: '' },
   body: 'Start with an exposure check. Thirty minutes, no access to your systems, and you finish with a written summary of where AI touches your business and what is worth examining first. If a full assessment is the right next step we will scope it with you. If it is not, we will say so.',
   primary: { label: 'Start a conversation', href: CONTACT },
   secondary: PATHWAY,
@@ -383,7 +363,7 @@ export const secAsmHero: ErpHero = {
 
 export const secAsmWhatHead: ErpSectionHead = {
   eyebrow: 'The short answer',
-  heading: { lead: 'What an AI security assessment', em: 'covers' },
+  heading: { lead: 'What an AI security assessment covers', em: '' },
 };
 
 export const secAsmDefinition: SecDefinition = {
@@ -395,7 +375,7 @@ export const secAsmDefinition: SecDefinition = {
 
 export const secAsmWhyHead: ErpSectionHead = {
   eyebrow: 'Why it matters',
-  heading: { lead: 'Why most businesses', em: 'start here' },
+  heading: { lead: 'Why most businesses start here', em: '' },
   sub: 'Almost every security conversation opens with somebody being quoted for a product. An assessment establishes whether that product solves your actual problem, and whether something cheaper solves more of it.',
 };
 
@@ -429,7 +409,7 @@ export const secAsmWhy: ErpWhy[] = [
 
 export const secAsmScopeHead: ErpSectionHead = {
   eyebrow: 'What is in scope',
-  heading: { lead: 'What we', em: 'look at' },
+  heading: { lead: 'What we look at', em: '' },
   sub: 'The same ground in both tiers, at different depth. Corporate scopes add the documentation and third-party work that assurance and procurement ask for.',
 };
 
@@ -448,7 +428,7 @@ export const secAsmScope: string[] = [
 
 export const secAsmReceiveHead: ErpSectionHead = {
   eyebrow: 'What you get',
-  heading: { lead: 'What you', em: 'receive' },
+  heading: { lead: 'What you receive', em: '' },
   sub: 'Four documents and a conversation. Every finding carries an owner and a sequence, and nothing is left as a generic recommendation.',
 };
 
@@ -482,7 +462,7 @@ export const secAsmReceive: ErpWhy[] = [
 
 export const secAsmStepsHead: ErpSectionHead = {
   eyebrow: 'How we work',
-  heading: { lead: 'How it', em: 'runs' },
+  heading: { lead: 'How it runs', em: '' },
   sub: 'Short by design. A long assessment delays the fixes, and the fixes are the point of it.',
 };
 
@@ -516,7 +496,7 @@ export const secAsmSteps: ErpStep[] = [
 
 export const secAsmTiersHead: ErpSectionHead = {
   eyebrow: 'Choosing a tier',
-  heading: { lead: 'Which tier', em: 'fits' },
+  heading: { lead: 'Which tier fits', em: '' },
   sub: 'The difference is depth and documentation rather than quality. Most businesses under roughly fifty staff are served by Essential.',
 };
 
@@ -576,7 +556,7 @@ export const secAsmTiers: SecTable = {
 export const secAsmNext: SecConnect = {
   head: {
     eyebrow: 'After the assessment',
-    heading: { lead: 'What usually', em: 'happens next' },
+    heading: { lead: 'What usually happens next', em: '' },
   },
   items: [
     {
@@ -601,12 +581,12 @@ export const secAsmNext: SecConnect = {
     },
   ],
   note: 'This work connects to everything else KEYOB builds, which is why it reads as stage nine but runs alongside all eight.',
-  link: { label: 'Back to AI security', href: SEC_PILLAR_PATH },
+  link: PATHWAY,
 };
 
 export const secAsmFaqHead: ErpSectionHead = {
   eyebrow: 'Common questions',
-  heading: { lead: 'Questions about', em: 'the assessment' },
+  heading: { lead: 'Questions about the assessment', em: '' },
 };
 
 export const secAsmFaq: ErpFaqItem[] = [
@@ -641,7 +621,7 @@ export const secAsmFaq: ErpFaqItem[] = [
 ];
 
 export const secAsmCta: ErpFinalCta = {
-  heading: { lead: 'Start with', em: 'thirty minutes' },
+  heading: { lead: 'Start with thirty minutes', em: '' },
   body: 'The exposure check needs no access to your systems and ends with a written summary of where AI touches your business and what is worth examining first. If a full assessment is the right next step we will scope it with you. If it is not, we will tell you that instead.',
   primary: { label: 'Start a conversation', href: CONTACT },
   secondary: PATHWAY,

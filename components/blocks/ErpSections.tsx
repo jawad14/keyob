@@ -24,7 +24,8 @@ import { erpHubLead } from '@/config/keyob-erp';
 export function ErpHeading({ head, className }: { head: ErpHead; className?: string }) {
   return (
     <h2 className={className ?? 'erp-h2'}>
-      {head.lead} <em>{head.em}</em>
+      {head.lead}
+      {head.em ? <> <em>{head.em}</em></> : null}
       {head.tail ? ` ${head.tail}` : ''}
     </h2>
   );
@@ -508,7 +509,8 @@ export function ErpFinalCtaSection({ cta }: { cta: ErpFinalCta }) {
       <div className="wrap">
         <div className="erp-cta" data-reveal>
           <h2>
-            {cta.heading.lead} <em>{cta.heading.em}</em>
+            {cta.heading.lead}
+            {cta.heading.em ? <> <em>{cta.heading.em}</em></> : null}
             {cta.heading.tail ? ` ${cta.heading.tail}` : ''}
           </h2>
           <p>{cta.body}</p>

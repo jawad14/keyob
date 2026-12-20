@@ -11050,6 +11050,8 @@ img, svg, video { max-width: 100%; height: auto; }
   box-shadow: 0 24px 48px -30px rgba(122, 90, 28, .38);
 }
 .sec-page .erp-stp:nth-child(n+4) .erp-stp-node { border-color: var(--keyob-bronze-soft); }
+.sec-page .erp-stp-k { color: var(--keyob-bronze-soft); }
+.sec-page .erp-hero .erp-eyebrow--cyan { color: var(--keyob-bronze-soft); }
 
 /* definition callout */
 .sec-def {

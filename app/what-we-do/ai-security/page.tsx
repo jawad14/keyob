@@ -2,13 +2,7 @@ import type { Metadata, Viewport } from 'next';
 import { Nav } from '@/components/blocks/Nav';
 import { Footer } from '@/components/blocks/Footer';
 import { RevealOnScroll } from '@/components/util/RevealOnScroll';
-import {
-  ErpCompare,
-  ErpFinalCtaSection,
-  ErpHero,
-  ErpSteps,
-  ErpWhyGrid,
-} from '@/components/blocks/ErpSections';
+import { ErpFinalCtaSection, ErpHero, ErpSteps, ErpWhyGrid } from '@/components/blocks/ErpSections';
 import { ErpFaq } from '@/components/blocks/ErpFaq';
 import {
   SecCardsSection,
@@ -20,7 +14,6 @@ import {
 import { SecPillarVisual } from '@/components/blocks/SecHeroVisuals';
 import {
   SEC_PILLAR_PATH,
-  secAssessmentTeaser,
   secCompareHead,
   secCompareTable,
   secConnect,
@@ -121,23 +114,20 @@ export default function AiSecurityPage() {
         />
       ))}
       <RevealOnScroll threshold={0.12} />
-      <ErpHero hero={secHero} visual={<SecPillarVisual />} />
-      <main className="sec-page">
-        <SecDefinitionSection head={secWhatHead} def={secDefinition} />
-        <ErpWhyGrid head={secWhyHead} items={secWhy} />
-        <SecListSection head={secSignsHead} items={secSigns} />
-        <SecCardsSection head={secDeliverablesHead} items={secDeliverables} />
-        <ErpSteps head={secStepsHead} steps={secSteps} />
-        <SecTableSection head={secCompareHead} table={secCompareTable} />
-        <SecConnectSection data={secConnect} />
-        <ErpCompare
-          title={secAssessmentTeaser.title}
-          body={secAssessmentTeaser.body}
-          cta={secAssessmentTeaser.cta}
-        />
-        <ErpFaq head={secFaqHead} items={secFaq} />
-        <ErpFinalCtaSection cta={secCta} />
-      </main>
+      <div className="sec-page">
+        <ErpHero hero={secHero} visual={<SecPillarVisual />} />
+        <main>
+          <SecDefinitionSection head={secWhatHead} def={secDefinition} />
+          <ErpWhyGrid head={secWhyHead} items={secWhy} />
+          <SecListSection head={secSignsHead} items={secSigns} />
+          <SecCardsSection head={secDeliverablesHead} items={secDeliverables} />
+          <ErpSteps head={secStepsHead} steps={secSteps} />
+          <SecTableSection head={secCompareHead} table={secCompareTable} />
+          <SecConnectSection data={secConnect} />
+          <ErpFaq head={secFaqHead} items={secFaq} defaultOpen={null} />
+          <ErpFinalCtaSection cta={secCta} />
+        </main>
+      </div>
       <Footer />
     </>
   );
